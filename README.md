@@ -1,16 +1,14 @@
-## Hi there 👋
+### Salve, amice.
 
-<!--
-**marcus-cato/marcus-cato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm MARCVS CORNELIVS CATO, a student learning cybersecurity, programming, and ancient languages. I like mixing dead scripts with modern code.
 
-Here are some ideas to get you started:
+#### What I'm into
+- **Tech & Security:** Python, Linux, and learning the basics of cybersecurity and cryptography.
+- **Ancient Languages:** Latin and Attic Greek (Ἀττική).
+- **Runic Scripts:** Old Turkic / Orkhon (𐰆𐰺𐰴𐰣) and Elder Futhark (ᚠᚢᚦᚨᚱᚲ).
+- **Modern Languages:** Turkish (native), English, learning Russian and a bit of French.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What I'm doing here
+- Building small Python tools for ancient scripts and language parsing.
+- Practicing basic security challenges.
+- Helping translate open-source projects.
